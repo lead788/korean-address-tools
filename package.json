@@ -1,6 +1,6 @@
 {
   "name": "korean-address-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "주소를 표준 형태로 바꾸고 검색·자동완성·동일성 판정·품질 진단까지 하는 Node.js 라이브러리 | Standardize, search, autocomplete, compare and quality-check Korean addresses.",
   "keywords": [
     "korean",
