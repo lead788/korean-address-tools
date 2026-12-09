@@ -1,0 +1,54 @@
+{
+  "name": "korean-address-tools",
+  "version": "1.0.0",
+  "description": "주소를 표준 형태로 바꾸고 검색·자동완성·동일성 판정·품질 진단까지 하는 Node.js 라이브러리 | Standardize, search, autocomplete, compare and quality-check Korean addresses.",
+  "keywords": [
+    "korean",
+    "korea",
+    "address-standardization",
+    "address-autocomplete",
+    "address-quality",
+    "주소표준화",
+    "주소정제",
+    "주소자동완성",
+    "주소동일성",
+    "주소품질",
+    "행정구역코드",
+    "주소록정리",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/geo_standardize?utm_source=npm&utm_medium=lib&utm_campaign=korean-address-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-address-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-address-tools/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
